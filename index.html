@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Santiago Orjuela</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!----Header and Nav Section-->
+    <section id="header" class="header">
+        <nav>
+            <a href="index.html">
+                <img src="images/queenslogo.png">
+            </a>
+
+            <div class="navLinks">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact Me</a></li>
+                </ul>
+            </div>
+        
+        </nav>
+
+
+    <div class="textBox">
+        <h1 class="Quattrocento-bold">Santiago Orjuela</h1>
+        <P>Computer Science | Artificial Intelligence</P>
+    </div>
+
+    </section>
+
+
+
+    <!---About Me Section--->
+    <section id="about" class="about fx-bg">
+        <h1 class="Quattrocento-bold">About Me</h1>
+        <p>
+            Hello there, I'm Santy and I'm from the GTA. I am currently studying Computer Science at Queen's University with a focus
+            on artificial intelligence and machine learning, while also minoring in Economics. Outside of class,
+            I enjoy picking up new skills and putting them into practice through side projects, like web development and 
+            building this website. When I'm not coding, I enjoy playing video games, working on cars, or spending time with friends.
+        </p>
+
+        <div class="skills">
+            <h1>Technical Skills & Tools</h1>
+            <ul>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />JAVA</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />PYTHON</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />JAVASCRIPT</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />HTML</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />CSS</li>
+                <li><img src="images/latex.png"/>LATEX</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />GIT</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />VSCODE</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />TAILWIND</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />NODEJS</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-plain.svg" />C++</li>
+            </ul>
+        </div>
+
+
+
+    </section>
+
+
+    <!---Project Section--->
+    <section id="projects" class="projects fx-bg">
+        <h1 class="Quattrocento-bold">Projects</h1>
+
+        <div class="project-carousel">
+            <button class="carousel-btn left" aria-label="Previous project">
+            <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="project-track">
+
+            <div class="project-card active">
+                <h2>SpotiJam</h2>
+                <p class="project-tech">Python · Spotify Web API · OAuth 2.0 · JSON</p>
+                <p>
+                Built a Python-based tool that analyzes a user’s Spotify library and organizes large, unstructured playlists into smaller, categorized collections. The application authenticates users via Spotify’s OAuth flow and securely manages access tokens to interact with the Spotify Web API.
+                Implemented logic to fetch tracks, clean and normalize song metadata, and remove duplicates before processing. Audio features such as energy, tempo, and genre information are used to group similar songs into organized playlists, improving library usability and discovery.
+                This project focuses on real-world API integration, data cleaning, and applying structured logic to messy user-generated data.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h2>Personal Portfolio Website</h2>
+                <p class="project-tech">HTML · CSS · JavaScript</p>
+                <p>
+                Designed and developed a fully responsive personal portfolio website from scratch using HTML, CSS, and JavaScript.
+                The site features a mobile-friendly navigation system with dynamic menu toggling, smooth scrolling, and responsive interactions across screen sizes. A contact form powered by the Web3Forms API enables direct email communication without requiring a backend server.
+                This project emphasizes clean UI design, accessibility, and maintaining a lightweight front-end architecture without relying on external frameworks.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h2>StirlingTech -- euphorAI</h2>
+                <p class="project-tech">CO-founder</p>
+                <p>
+                Co-founded StirlingTech, a startup focused on building a highly personal, always-available AI agent called euphorAI. The goal of the project is to create an AI assistant that runs continuously on a user’s device and provides contextual, task-oriented help tailored to the individual user, similar to a personal digital companion rather than a traditional chatbot.
+                </p>
+            </div>
+
+            </div>
+
+            <button class="carousel-btn right" aria-label="Next project">
+            <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+
+    <!---Contact Me Section--->
+    <section id="contact" class="contact fx-bg">
+        <h1 class="Quattrocento-bold">Contact Me</h1>      
+
+        <div class="contactCont">
+            <form action="https://api.web3forms.com/submit" method="POST" class="contactLeft">
+                <div class="contactLeftTitle">
+                    <h2>Send Me A Message</h2>
+                    <hr>
+                </div>
+                <input type="hidden" name="access_key" value="60baad40-1f7a-4a0e-8894-21eb9b5c631f">
+                <input type="text" name="name" placeholder="Enter Your Name" class="contactInput" required>
+                <input type="email" name="email" placeholder="Enter Your Email" class="contactInput" required>
+                <textarea name="message" placeholder="Enter Your Message" class="contactInput" required></textarea>
+                <button type="submit">Send<i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+
+
+        <div class="links">
+            <ul>
+                <li><a href="https://github.com/santyE90" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /></a></li>
+                <li><a href="https://linkedin.com/in/santiago-orjuela-209b85379/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" /></a></li>
+            </ul>
+        </div>
+
+        <div class="endbutton">
+            <button onClick="homeScroll()"><i class="fa-solid fa-arrow-up"></i></button>
+        </div>
+
+    </section>
+    
+
+    <script src="script.js"></script>
+</body>
+
+</html>
